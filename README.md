@@ -34,6 +34,7 @@ The repository covers core competencies across software engineering and system d
 - **C**
 - **C++**
 - **Java**
+- **JavaScript**
 
 ---
 
@@ -94,7 +95,7 @@ The codebase is organized conceptually rather than by language:
 16-design-patterns-and-lld/
 ```
 
-As implementations are added, language-specific subdirectories (`c/`, `cpp/`, `java/`) are created within each module to keep multi-language implementations cleanly separated.
+As implementations are added, language-specific subdirectories (`c/`, `cpp/`, `java/`, `js/`) are created within each module to keep multi-language implementations cleanly separated.
 
 ---
 
@@ -115,5 +116,5 @@ Key architectural implementations and system focus areas covered across this rep
 
 The repository is continuously expanded as new concepts and implementations are completed. 
 
-- Implementation status and completed program tracking: [Progress Tracker](PROGRESS.md)
+- Implementation status and language-wise program tracking: [Progress Tracker](PROGRESS.md)
 - Complete curriculum and learning roadmap: [Learning Roadmap](ROADMAP.md)

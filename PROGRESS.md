@@ -3,36 +3,43 @@
 This document tracks all programs coded manually and organized into the **Industrial Programming Lab**.
 
 > [!NOTE]
-> Every entry in this tracker reflects programs written by hand and organized into their designated conceptual module.
+> Every entry in this tracker reflects programs written by hand and organized into their designated conceptual module, tracked separately by programming language.
 
 ---
 
 ## Progress Overview
 
-| Section | Status | Programs |
-|---|---|---:|
-| Logic Building | In Progress | 130 |
-| Arrays & Matrices | Not Started | 0 |
-| Strings | Not Started | 0 |
-| Bit Manipulation | Not Started | 0 |
-| Memory Management | Not Started | 0 |
-| Structures & Generic Programming | Not Started | 0 |
-| Recursion | Not Started | 0 |
-| Data Structure Implementation | Not Started | 0 |
-| Searching & Sorting | Not Started | 0 |
-| Core Java | Not Started | 0 |
-| Java Collections | Not Started | 0 |
-| File & System Programming | Not Started | 0 |
-| Network Programming | Not Started | 0 |
-| Multithreading | Not Started | 0 |
-| Object-Oriented Design | Not Started | 0 |
-| Design Patterns & LLD | Not Started | 0 |
+| Compartment | C | C++ | Java | JavaScript | Total | Status |
+|---|---:|---:|---:|---:|---:|---|
+| Logic Building | 83 | 0 | 47 | 20 | 150 | In Progress |
+| Arrays & Matrices | 0 | 0 | 0 | 4 | 4 | In Progress |
+| Strings | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Bit Manipulation | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Memory Management | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Structures & Generic Programming | 0 | 0 | 0 | 2 | 2 | In Progress |
+| Recursion | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Searching & Sorting | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Core Java | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Java Collections | 0 | 0 | 0 | 0 | 0 | Not Started |
+| File & System Programming | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Network Programming | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Multithreading | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Object-Oriented Design | 0 | 0 | 0 | 5 | 5 | In Progress |
+| Design Patterns & LLD | 0 | 0 | 0 | 0 | 0 | Not Started |
+| **Overall Total** | **83** | **0** | **47** | **31** | **161** | **Active (Phase 1 & Phase 2)** |
 
 ---
 
 ## Cumulative Summary
 
 - **Total Conceptual Modules**: 16
-- **Total Programs Completed**: 130
+- **Active Modules**: 4 (`01-logic-building`, `02-arrays-and-matrices`, `06-structures-and-generic-programming`, `15-object-oriented-design`)
+- **Language Totals**:
+  - **C**: 83
+  - **C++**: 0
+  - **Java**: 47
+  - **JavaScript**: 31
+- **Grand Total Programs Completed**: 161
 - **Repository Setup**: Initialized
-- **Active Phase**: Phase 1 — Logic Building
+- **Active Phases**: Phase 1 (Logic Building) & Phase 2 (Arrays and Matrices)

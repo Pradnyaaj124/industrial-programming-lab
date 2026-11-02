@@ -11,7 +11,7 @@ This document tracks all programs coded manually and organized into the **Indust
 
 | Compartment | C | C++ | Java | JavaScript | Total | Status |
 |---|---:|---:|---:|---:|---:|---|
-| Logic Building | 83 | 0 | 47 | 20 | 150 | In Progress |
+| Logic Building | 106 | 0 | 47 | 20 | 173 | In Progress |
 | Arrays & Matrices | 0 | 0 | 0 | 4 | 4 | In Progress |
 | Strings | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Bit Manipulation | 0 | 0 | 0 | 0 | 0 | Not Started |
@@ -27,7 +27,7 @@ This document tracks all programs coded manually and organized into the **Indust
 | Multithreading | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Object-Oriented Design | 0 | 0 | 0 | 5 | 5 | In Progress |
 | Design Patterns & LLD | 0 | 0 | 0 | 0 | 0 | Not Started |
-| **Overall Total** | **83** | **0** | **47** | **31** | **161** | **Active (Phase 1 & Phase 2)** |
+| **Overall Total** | **106** | **0** | **47** | **31** | **184** | **Active (Phase 1 & Phase 2)** |
 
 ---
 
@@ -36,10 +36,10 @@ This document tracks all programs coded manually and organized into the **Indust
 - **Total Conceptual Modules**: 16
 - **Active Modules**: 4 (`01-logic-building`, `02-arrays-and-matrices`, `06-structures-and-generic-programming`, `15-object-oriented-design`)
 - **Language Totals**:
-  - **C**: 83
+  - **C**: 106
   - **C++**: 0
   - **Java**: 47
   - **JavaScript**: 31
-- **Grand Total Programs Completed**: 161
+- **Grand Total Programs Completed**: 184
 - **Repository Setup**: Initialized
 - **Active Phases**: Phase 1 (Logic Building) & Phase 2 (Arrays and Matrices)

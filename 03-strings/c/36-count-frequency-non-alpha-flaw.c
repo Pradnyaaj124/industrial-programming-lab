@@ -1,0 +1,41 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+void countFrequencyX(char *str)
+{
+    int iCountSmall = 0;
+    int iCountCap = 0;
+    int iCountDigit = 0;
+    while(*str != '\0')
+    {
+        if(*str >= 'a' && *str <= 'z')
+        {
+            iCountSmall++;
+        }
+        else if(*str >= 'A' && *str <= 'Z')
+        {
+            iCountCap++;
+        }
+        else        // issue
+        {
+            iCountDigit++;
+        }
+        str++;
+    }
+    printf("frequency of small letters : %d\n" , iCountSmall);
+    printf("frequency of Capital letters : %d\n" , iCountCap);
+    printf("frequency of Digits : %d\n" , iCountDigit);
+    
+}
+
+int main()
+{
+    char arr[100] = {'\0'};
+
+    printf("Enter string : \n");
+    scanf("%[^'\n']s", arr);
+
+    countFrequencyX(arr);
+
+    return EXIT_SUCCESS;
+}

@@ -13,7 +13,7 @@ This document tracks all programs coded manually and organized into the **Indust
 |---|---:|---:|---:|---:|---:|---|
 | Logic Building | 147 | 0 | 47 | 20 | 214 | In Progress |
 | Arrays & Matrices | 0 | 0 | 0 | 4 | 4 | In Progress |
-| Strings | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Strings | 38 | 0 | 0 | 0 | 38 | In Progress |
 | Bit Manipulation | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Memory Management | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Structures & Generic Programming | 0 | 0 | 0 | 2 | 2 | In Progress |
@@ -27,19 +27,19 @@ This document tracks all programs coded manually and organized into the **Indust
 | Multithreading | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Object-Oriented Design | 0 | 0 | 0 | 5 | 5 | In Progress |
 | Design Patterns & LLD | 0 | 0 | 0 | 0 | 0 | Not Started |
-| **Overall Total** | **147** | **0** | **47** | **31** | **225** | **Active (Phase 1 & Phase 2)** |
+| **Overall Total** | **185** | **0** | **47** | **31** | **263** | **Active (Phase 1, Phase 2 & Phase 3)** |
 
 ---
 
 ## Cumulative Summary
 
 - **Total Conceptual Modules**: 16
-- **Active Modules**: 4 (`01-logic-building`, `02-arrays-and-matrices`, `06-structures-and-generic-programming`, `15-object-oriented-design`)
+- **Active Modules**: 5 (`01-logic-building`, `02-arrays-and-matrices`, `03-strings`, `06-structures-and-generic-programming`, `15-object-oriented-design`)
 - **Language Totals**:
-  - **C**: 147
+  - **C**: 185
   - **C++**: 0
   - **Java**: 47
   - **JavaScript**: 31
-- **Grand Total Programs Completed**: 225
+- **Grand Total Programs Completed**: 263
 - **Repository Setup**: Initialized
-- **Active Phases**: Phase 1 (Logic Building) & Phase 2 (Arrays and Matrices)
+- **Active Phases**: Phase 1 (Logic Building), Phase 2 (Arrays and Matrices) & Phase 3 (Strings)

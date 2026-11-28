@@ -14,7 +14,7 @@ This document tracks all programs coded manually and organized into the **Indust
 | Logic Building | 147 | 6 | 47 | 20 | 220 | In Progress |
 | Arrays & Matrices | 0 | 0 | 0 | 4 | 4 | In Progress |
 | Strings | 38 | 0 | 0 | 0 | 38 | In Progress |
-| Bit Manipulation | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Bit Manipulation | 12 | 0 | 0 | 0 | 12 | In Progress |
 | Memory Management | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Structures & Generic Programming | 0 | 10 | 0 | 2 | 12 | In Progress |
 | Recursion | 0 | 0 | 0 | 0 | 0 | Not Started |
@@ -27,19 +27,19 @@ This document tracks all programs coded manually and organized into the **Indust
 | Multithreading | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Object-Oriented Design | 1 | 8 | 0 | 5 | 14 | In Progress |
 | Design Patterns & LLD | 0 | 0 | 0 | 0 | 0 | Not Started |
-| **Overall Total** | **186** | **24** | **47** | **31** | **288** | **Active (Phase 1, Phase 2, Phase 3, Phase 6 & Phase 15)** |
+| **Overall Total** | **198** | **24** | **47** | **31** | **300** | **Active (Phase 1, Phase 2, Phase 3, Phase 4, Phase 6 & Phase 15)** |
 
 ---
 
 ## Cumulative Summary
 
 - **Total Conceptual Modules**: 16
-- **Active Modules**: 5 (`01-logic-building`, `02-arrays-and-matrices`, `03-strings`, `06-structures-and-generic-programming`, `15-object-oriented-design`)
+- **Active Modules**: 6 (`01-logic-building`, `02-arrays-and-matrices`, `03-strings`, `04-bit-manipulation`, `06-structures-and-generic-programming`, `15-object-oriented-design`)
 - **Language Totals**:
-  - **C**: 186
+  - **C**: 198
   - **C++**: 24
   - **Java**: 47
   - **JavaScript**: 31
-- **Grand Total Programs Completed**: 288
+- **Grand Total Programs Completed**: 300
 - **Repository Setup**: Initialized
-- **Active Phases**: Phase 1 (Logic Building), Phase 2 (Arrays and Matrices), Phase 3 (Strings), Phase 6 (Structures & Generic Programming) & Phase 15 (Object-Oriented Design)
+- **Active Phases**: Phase 1 (Logic Building), Phase 2 (Arrays & Matrices), Phase 3 (Strings), Phase 4 (Bit Manipulation), Phase 6 (Structures & Generic Programming) & Phase 15 (Object-Oriented Design)

@@ -21,25 +21,25 @@ This document tracks all programs coded manually and organized into the **Indust
 | Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Searching & Sorting | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Core Java | 0 | 0 | 0 | 0 | 0 | Not Started |
-| Java Collections | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Java Collections | 0 | 0 | 10 | 0 | 10 | In Progress |
 | File & System Programming | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Network Programming | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Multithreading | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Object-Oriented Design | 1 | 8 | 0 | 5 | 14 | In Progress |
 | Design Patterns & LLD | 0 | 0 | 0 | 0 | 0 | Not Started |
-| **Overall Total** | **276** | **39** | **59** | **31** | **405** | **Active (Phase 1, Phase 2, Phase 3, Phase 4, Phase 6 & Phase 15)** |
+| **Overall Total** | **276** | **39** | **69** | **31** | **415** | **Active (Phase 1, 2, 3, 4, 6, 11 & 15)** |
 
 ---
 
 ## Cumulative Summary
 
 - **Total Conceptual Modules**: 16
-- **Active Modules**: 6 (`01-logic-building`, `02-arrays-and-matrices`, `03-strings`, `04-bit-manipulation`, `06-structures-and-generic-programming`, `15-object-oriented-design`)
+- **Active Modules**: 7 (`01-logic-building`, `02-arrays-and-matrices`, `03-strings`, `04-bit-manipulation`, `06-structures-and-generic-programming`, `11-java-collections`, `15-object-oriented-design`)
 - **Language Totals**:
   - **C**: 276
   - **C++**: 39
-  - **Java**: 59
+  - **Java**: 69
   - **JavaScript**: 31
-- **Grand Total Programs Completed**: 405
+- **Grand Total Programs Completed**: 415
 - **Repository Setup**: Initialized
-- **Active Phases**: Phase 1 (Logic Building), Phase 2 (Arrays & Matrices), Phase 3 (Strings), Phase 4 (Bit Manipulation), Phase 6 (Structures & Generic Programming) & Phase 15 (Object-Oriented Design)
+- **Active Phases**: Phase 1 (Logic Building), Phase 2 (Arrays & Matrices), Phase 3 (Strings), Phase 4 (Bit Manipulation), Phase 6 (Structures & Generic Programming), Phase 11 (Java Collections) & Phase 15 (Object-Oriented Design)

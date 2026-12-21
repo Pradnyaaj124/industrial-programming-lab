@@ -21,13 +21,13 @@ This document tracks all programs coded manually and organized into the **Indust
 | Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Searching & Sorting | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Core Java | 0 | 0 | 0 | 0 | 0 | Not Started |
-| Java Collections | 0 | 0 | 10 | 0 | 10 | In Progress |
+| Java Collections | 0 | 0 | 41 | 0 | 41 | In Progress |
 | File & System Programming | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Network Programming | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Multithreading | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Object-Oriented Design | 1 | 8 | 0 | 5 | 14 | In Progress |
 | Design Patterns & LLD | 0 | 0 | 0 | 0 | 0 | Not Started |
-| **Overall Total** | **276** | **39** | **69** | **31** | **415** | **Active (Phase 1, 2, 3, 4, 6, 11 & 15)** |
+| **Overall Total** | **276** | **39** | **100** | **31** | **446** | **Active (Phase 1, 2, 3, 4, 6, 11 & 15)** |
 
 ---
 
@@ -38,8 +38,8 @@ This document tracks all programs coded manually and organized into the **Indust
 - **Language Totals**:
   - **C**: 276
   - **C++**: 39
-  - **Java**: 69
+  - **Java**: 100
   - **JavaScript**: 31
-- **Grand Total Programs Completed**: 415
+- **Grand Total Programs Completed**: 446
 - **Repository Setup**: Initialized
 - **Active Phases**: Phase 1 (Logic Building), Phase 2 (Arrays & Matrices), Phase 3 (Strings), Phase 4 (Bit Manipulation), Phase 6 (Structures & Generic Programming), Phase 11 (Java Collections) & Phase 15 (Object-Oriented Design)

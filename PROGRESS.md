@@ -17,7 +17,7 @@ This document tracks all programs coded manually and organized into the **Indust
 | Bit Manipulation | 12 | 0 | 0 | 0 | 12 | In Progress |
 | Memory Management | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Structures & Generic Programming | 0 | 10 | 0 | 2 | 12 | In Progress |
-| Recursion | 0 | 0 | 0 | 0 | 0 | Not Started |
+| Recursion | 20 | 0 | 0 | 0 | 20 | In Progress |
 | Data Structure Implementation | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Searching & Sorting | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Core Java | 0 | 0 | 0 | 0 | 0 | Not Started |
@@ -27,19 +27,19 @@ This document tracks all programs coded manually and organized into the **Indust
 | Multithreading | 0 | 0 | 0 | 0 | 0 | Not Started |
 | Object-Oriented Design | 1 | 8 | 0 | 5 | 14 | In Progress |
 | Design Patterns & LLD | 0 | 0 | 0 | 0 | 0 | Not Started |
-| **Overall Total** | **276** | **39** | **100** | **31** | **446** | **Active (Phase 1, 2, 3, 4, 6, 11 & 15)** |
+| **Overall Total** | **296** | **39** | **100** | **31** | **466** | **Active (Phase 1, 2, 3, 4, 6, 7, 11 & 15)** |
 
 ---
 
 ## Cumulative Summary
 
 - **Total Conceptual Modules**: 16
-- **Active Modules**: 7 (`01-logic-building`, `02-arrays-and-matrices`, `03-strings`, `04-bit-manipulation`, `06-structures-and-generic-programming`, `11-java-collections`, `15-object-oriented-design`)
+- **Active Modules**: 8 (`01-logic-building`, `02-arrays-and-matrices`, `03-strings`, `04-bit-manipulation`, `06-structures-and-generic-programming`, `07-recursion`, `11-java-collections`, `15-object-oriented-design`)
 - **Language Totals**:
-  - **C**: 276
+  - **C**: 296
   - **C++**: 39
   - **Java**: 100
   - **JavaScript**: 31
-- **Grand Total Programs Completed**: 446
+- **Grand Total Programs Completed**: 466
 - **Repository Setup**: Initialized
-- **Active Phases**: Phase 1 (Logic Building), Phase 2 (Arrays & Matrices), Phase 3 (Strings), Phase 4 (Bit Manipulation), Phase 6 (Structures & Generic Programming), Phase 11 (Java Collections) & Phase 15 (Object-Oriented Design)
+- **Active Phases**: Phase 1 (Logic Building), Phase 2 (Arrays & Matrices), Phase 3 (Strings), Phase 4 (Bit Manipulation), Phase 6 (Structures & Generic Programming), Phase 7 (Recursion), Phase 11 (Java Collections) & Phase 15 (Object-Oriented Design)
